@@ -1,1 +1,1 @@
-Pré-print (em breve).
+Os artigos referência do projeto.
